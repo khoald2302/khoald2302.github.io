@@ -5,7 +5,7 @@
   "tagline": "Block the apps that pull you in, on your own schedule — calmly, privately, with no account.",
   "app_store_id": "6833516179",
   "contact_email": "khoald2302.ai@gmail.com",
-  "last_updated": "2026-11-12",
+  "last_updated": "2026-12-04",
   "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   "ads": false,
   "tracking": false,
@@ -41,7 +41,7 @@
     "The apps, categories and websites you choose to block. iOS gives Kindlock only opaque tokens for apps and categories, so the app itself never learns their names.",
     "Your app groups, schedules, daily limits, focus sessions, Gentle and Strict settings, and challenges.",
     "Your plan history: days you kept a plan, focus sessions finished, extra-time requests and the reasons you typed.",
-    "A one-way hash of your unlock key, NFC tag or partner code, never the key itself.",
+    "A one-way hash of your unlock key or partner code, never the key itself.",
     "Screen time numbers in Insights are drawn by Apple's own Screen Time report on your iPhone; Kindlock cannot read them as numbers and never sends them anywhere.",
     "Delete everything at any time with **Settings → Delete all data**, or by deleting the app."
   ],
@@ -65,10 +65,6 @@
     {
       "name": "Camera",
       "why": "only if you choose an unlock key for Strict mode, to scan that key. Nothing is recorded or saved; only a one-way hash of the key is kept on your iPhone."
-    },
-    {
-      "name": "NFC",
-      "why": "only if you choose an NFC tag as your unlock method, to write and read your own tag."
     }
   ],
   "your_controls": [
