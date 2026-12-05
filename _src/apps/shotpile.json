@@ -1,0 +1,110 @@
+{
+  "slug": "shotpile",
+  "name": "Shotpile: Private Screenshots",
+  "device_name": "Shotpile",
+  "tagline": "Search, sort and clean up your screenshots, all on your iPhone. Finds the ones that hold private details. No account, no server.",
+  "app_store_id": "6842835472",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2026-12-05",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "storage_summary": "Your photos, the text Shotpile reads from them, your boards and your settings stay on your iPhone. The only data that leaves it is anonymous usage measurement, which never includes any of that.",
+  "processors": {
+    "google_analytics": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures which features are used and which errors happen (for example whether onboarding was finished, a cleanup was done or the Pro screen was opened) so we can fix problems and improve Shotpile. Not used for advertising or cross-app tracking, and it does not read your advertising identifier.",
+      "data": "usage events and fixed error codes (never your photos, the text read from them, search words, board names or the kinds of private information found), the Pro plan chosen and whether a purchase succeeded, an app-instance identifier, app version, device model, OS version, locale and approximate region derived from your IP address",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes Shotpile Pro subscriptions and the one-time Lifetime purchase and verifies that you own them.",
+      "data": "your purchase and subscription transactions, handled by Apple. We never see your payment details, Apple Account or name",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    }
+  },
+  "data_sent": [
+    {
+      "what": "Usage events and fixed error codes, app version, device model, OS version, an app-instance identifier and approximate region. Never your photos, the text read from them, search words, board names or the kinds of private information found",
+      "to": "google_analytics",
+      "why": "Understand which features are used and which errors happen, so we can fix and improve the app"
+    },
+    {
+      "what": "Purchase and subscription transactions for Shotpile Pro",
+      "to": "apple_storekit",
+      "why": "Process payments and unlock Pro; handled entirely by Apple"
+    }
+  ],
+  "stored_on_device": [
+    "Your photos stay in Photos. Shotpile reads them in place and does not copy, upload or edit them, except when you ask it to hide a photo from Photos.",
+    "The text Shotpile reads from your screenshots, so you can search it. Before it is saved, card numbers, one-time codes, passwords, account numbers, ID numbers and recovery phrases are replaced with dots.",
+    "Your boards, labels, categories, temporary-screenshot expiry dates and settings.",
+    "Notes about screenshots you hid: iOS does not let apps see photos in the Hidden album, so Shotpile keeps the text, boards and labels it already had so you can still find them.",
+    "Everything above is read on your iPhone: text reading uses Apple's Vision, sorting uses Apple's on-device models, and checks for sensitive photos use Apple's Sensitive Content Analysis. None of it is sent anywhere. Results of the sensitive-photo check never leave your iPhone and are not used for analytics.",
+    "If you back up your iPhone to iCloud, Shotpile's saved data goes into your own backup like any other app's. We cannot see it.",
+    "Delete it at any time with **Settings → Delete Shotpile data**, or by deleting the app."
+  ],
+  "not_collected": [
+    "Your name, email address or any account, because Shotpile has no sign-in and no server of its own.",
+    "Your photos or screenshots, the text read from them, search words or board names.",
+    "Which of your photos were flagged as sensitive, or whether any were.",
+    "Your advertising identifier (IDFA), precise location or contacts. Shotpile never shows the App Tracking Transparency prompt and shows no ads.",
+    "Camera photos' text: if you turn on **Also check camera photos**, they are checked on your iPhone and the text read from them is not saved.",
+    "Crash reports, because the app includes no crash-reporting SDK.",
+    "Payment details, which are handled by Apple."
+  ],
+  "permissions": [
+    {
+      "name": "Photos",
+      "why": "to read the text in your screenshots so you can search, sort and clean them, and to hide or delete the photos you choose. If you turn on **Also check camera photos**, it also covers your camera photos. Everything is processed on your iPhone. You can change or revoke access at any time in iOS Settings → Shotpile → Photos."
+    },
+    {
+      "name": "Face ID",
+      "why": "only so that you can protect the screen that lists photos flagged as sensitive. Face ID is handled by iOS; Shotpile never receives your biometric data."
+    },
+    {
+      "name": "Notifications",
+      "why": "only if you turn on the weekly cleanup reminder or a free-trial reminder. They are scheduled on your iPhone."
+    }
+  ],
+  "your_controls": [
+    "**Delete all your Shotpile data** in **Settings → Delete Shotpile data**, or by deleting the app. Your photos in Photos are not touched.",
+    "**Turn off camera photo checks** with **Settings → Also check camera photos**. Shotpile then forgets what it found in them.",
+    "**Change or revoke Photos, Face ID or Notifications access** in iOS Settings → Shotpile."
+  ],
+  "subscription": {
+    "restore_location": "in **Settings → Subscription**, or at the bottom of the Shotpile Pro screen"
+  },
+  "support_faq": [
+    {
+      "q": "Why can't I see all my screenshots?",
+      "a": "You may have given Shotpile access to only some photos. Open iOS **Settings → Shotpile → Photos** and choose **Full Access**."
+    },
+    {
+      "q": "Why is reading slow?",
+      "a": "Shotpile reads each screenshot on your iPhone, which takes a moment per image. The newest screenshots are read first and search works on what has been read so far. It runs while the app is open and continues the next time you open it."
+    },
+    {
+      "q": "Where do hidden screenshots go?",
+      "a": "To the Hidden album in Photos, which iPhone locks with Face ID by default. Apps can't see photos in that album, so Shotpile keeps only what it already read: the text, boards and labels. To see or unhide a photo, open Photos."
+    },
+    {
+      "q": "Does Shotpile look at my camera photos?",
+      "a": "Only if you turn on **Also check camera photos**. Shotpile then looks for documents and cards and, if Sensitive Content Warning is on in iOS, sensitive photos. Everything is checked on your iPhone, and Shotpile doesn't keep the text of camera photos."
+    },
+    {
+      "q": "Does Shotpile delete anything by itself?",
+      "a": "No. Photos are only deleted or hidden when you ask. Deleted photos stay in Recently Deleted in Photos for 30 days."
+    },
+    {
+      "q": "How do I remove everything Shotpile saved?",
+      "a": "Open **Settings → Delete Shotpile data**. This removes Shotpile's saved text, boards and labels, and does not delete your photos. Screenshots you hid stay in the Hidden album in Photos, and Shotpile won't see them again."
+    },
+    {
+      "q": "What happens to my boards if Pro ends?",
+      "a": "Nothing is deleted. Your first 3 boards keep working as usual and the rest become view-only until you resubscribe."
+    }
+  ]
+}
