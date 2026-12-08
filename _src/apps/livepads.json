@@ -1,0 +1,90 @@
+{
+  "slug": "livepads",
+  "name": "Auralab",
+  "device_name": "Auralab",
+  "tagline": "Live ambient pads for worship and live music — pick a key, press play, and the pad keeps sounding under your band. Works offline, no account, no subscription.",
+  "app_store_id": "6843244556",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2026-12-08",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "storage_summary": "Your setlists, your sound, key, chord type, reverb and intensity choices, and your settings are stored only on your iPhone or iPad. Every pad is generated on your device, so playing works fully offline. The only data that leaves your device is anonymous usage measurement.",
+  "nothing_sent_detail": "Auralab generates its sound on your device and never records or sends audio. Your setlists and song names never leave your device.",
+  "processors": {
+    "google_analytics": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures how the app is used (for example whether onboarding was finished, whether the Pro screen was opened, whether an error was shown) so we can fix problems and improve Auralab. Not used for advertising or cross-app tracking.",
+      "data": "usage events and their settings (never your setlists, song names or audio), an app-instance identifier, app version, device model, OS version, locale, approximate region derived from your IP address",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes the one-time Auralab Pro purchase and verifies that you own it.",
+      "data": "your purchase receipt, handled by Apple. We never see your payment details, Apple Account or name.",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    }
+  },
+  "data_sent": [
+    {
+      "what": "Usage events (never your setlists, song names or audio), app-instance identifier, app and device info, approximate region",
+      "to": "google_analytics",
+      "why": "Understand how the app is used and improve it"
+    },
+    {
+      "what": "Your purchase receipt",
+      "to": "apple_storekit",
+      "why": "Confirm that you own Auralab Pro"
+    }
+  ],
+  "stored_on_device": [
+    "Your setlists: song names, and the key, chord type, sound, reverb and intensity saved for each song.",
+    "Your last sound, key and mix settings, so the app opens where you left off.",
+    "Delete everything at any time by deleting the app."
+  ],
+  "not_collected": [
+    "Your name, email address or any account, because Auralab has no sign-in.",
+    "Audio of any kind — Auralab does not use the microphone and never records you or your band.",
+    "Your setlists and song names, which never leave your device.",
+    "Your advertising identifier (IDFA), precise location, contacts or browsing history. Auralab does not track you across apps and never shows the App Tracking Transparency prompt.",
+    "Crash reports, because the app includes no crash-reporting SDK.",
+    "Payment details — Auralab Pro is bought through Apple, and we never see your card, Apple Account or name."
+  ],
+  "permissions": [],
+  "your_controls": [
+    "**Delete a setlist or a song** in the Setlist tab at any time.",
+    "**Delete all your data** by deleting the app. Usage measurement stops with it."
+  ],
+  "support_faq": [
+    {
+      "q": "Does Auralab need an internet connection?",
+      "a": "No. Every pad is generated on your device, so playing, changing key and switching songs all work offline, even in Airplane Mode."
+    },
+    {
+      "q": "Will the sound cut out when I change key or song?",
+      "a": "No. Changing key, chord type, sound or song crossfades from the old pad to the new one without a gap. If a phone call interrupts playback, Auralab stops safely and shows a banner; tap it to play again."
+    },
+    {
+      "q": "Can I control Auralab hands-free?",
+      "a": "Yes. A Bluetooth page-turner pedal or keyboard can move to the next song in your setlist, and you can skip songs from the Lock Screen. Each song changes key, chord type, sound, reverb and intensity in one crossfade."
+    },
+    {
+      "q": "Is Auralab free? What does Auralab Pro add?",
+      "a": "Auralab is free to download with 2 sounds and one setlist of up to 5 songs. You can preview every locked sound for 15 seconds in your current key as often as you like. **Auralab Pro** is a one-time purchase — no subscription, no ads — that unlocks every sound and unlimited setlists."
+    },
+    {
+      "q": "How do I restore Auralab Pro?",
+      "a": "Tap **Restore Purchases** on the Pro screen or in Settings. Make sure you are signed in with the same Apple Account you used to buy."
+    },
+    {
+      "q": "How do I get a refund?",
+      "a": "Refunds are handled by Apple. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com)."
+    },
+    {
+      "q": "How do I delete my data?",
+      "a": "Delete setlists in the app, or delete the app. Your setlists and settings live only on your device, so deleting the app removes them completely."
+    }
+  ],
+  "purchases": true
+}
