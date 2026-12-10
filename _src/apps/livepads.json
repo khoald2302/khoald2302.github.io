@@ -5,7 +5,7 @@
   "tagline": "Live ambient pads for worship and live music — pick a key, press play, and the pad keeps sounding under your band. Works offline, no account, no subscription.",
   "app_store_id": "6843244556",
   "contact_email": "khoald2302.ai@gmail.com",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-11",
   "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   "ads": false,
   "tracking": false,
@@ -51,7 +51,9 @@
     "Crash reports, because the app includes no crash-reporting SDK.",
     "Payment details — Auralab Pro is bought through Apple, and we never see your card, Apple Account or name."
   ],
-  "permissions": [],
+  "permissions": [
+    {"name": "Bluetooth", "why": "only if you choose to pair a Bluetooth MIDI device, such as a foot pedal or controller, with the Pocket Stage module. Auralab uses Bluetooth only to talk to that device; nothing is collected or sent anywhere."}
+  ],
   "your_controls": [
     "**Delete a setlist or a song** in the Setlist tab at any time.",
     "**Delete all your data** by deleting the app. Usage measurement stops with it."
