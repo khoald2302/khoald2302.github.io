@@ -1,0 +1,72 @@
+{
+  "slug": "winder",
+  "name": "Winder: Film Roll & Darkroom",
+  "device_name": "Winder",
+  "tagline": "A film roll camera: load a roll, shoot without looking back, and let the darkroom develop it.",
+  "app_store_id": "6848665761",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2026-12-19",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "storage_summary": "Every photo you take with Winder is developed on your iPhone and is never uploaded to us or anyone we work with. Undeveloped rolls stay inside the app; developed rolls are saved to your own Photos library. The only data the app sends is anonymous usage measurement and, if you buy Winder Pro, the purchase handled by Apple.",
+  "processors": {
+    "google_analytics": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures how the app is used (for example whether a roll was loaded, sent to the darkroom or saved, which film was chosen, whether the Pro screen was opened and a purchase completed, and which errors people run into) so we can fix problems and improve Winder. Not used for advertising or cross-app tracking.",
+      "data": "a small set of usage events and their settings such as film type and roll length (never your photos or the names of your rolls), an app-instance identifier, app version, device model, OS version, locale, approximate region derived from your IP address, and purchase events (product and result)",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes your purchase or subscription payment and verifies that you own Winder Pro.",
+      "data": "your purchase receipt, handled by Apple. We never see your payment details, Apple Account or name",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    }
+  },
+  "data_sent": [
+    { "what": "Usage events (no photos, no roll names), app-instance identifier, app and device info, approximate region, purchase events", "to": "google_analytics", "why": "Understand how the app is used and improve it" },
+    { "what": "Your purchase receipt", "to": "apple_storekit", "why": "Confirm that you own Winder Pro" }
+  ],
+  "stored_on_device": [
+    "Your rolls: the photos you take, the film you chose, the roll's name and dates, and the developed versions.",
+    "Developed photos are also saved to your Photos library. From then on they are yours, outside the app.",
+    "Your settings: shutter sound, auto-advance and mirrored selfies.",
+    "If **iCloud Backup** is on for your iPhone, Apple includes your rolls in that backup. It belongs to your Apple Account and we have no access to it.",
+    "Deleting the app removes everything stored inside Winder, including rolls that have not been developed yet. Photos already saved to your Photos library stay there."
+  ],
+  "not_collected": [
+    "Your name, email address or any account. The app has no sign-in.",
+    "Your photos, what is in them, or the names you give your rolls.",
+    "Your photo library. Winder only asks to **add** photos and cannot read or browse your library.",
+    "Your advertising identifier (IDFA), location, contacts, microphone or browsing history. Winder shows no ads, does not track you across apps and never shows the App Tracking Transparency prompt."
+  ],
+  "permissions": [
+    { "name": "Camera", "why": "to take the photos on your roll. Photos are developed on your iPhone and never uploaded." },
+    { "name": "Photos (add only)", "why": "to save your developed rolls to your Photos library. Winder cannot read your library with this permission." },
+    { "name": "Notifications", "why": "to tell you when a roll is ready. The reminder is scheduled on your iPhone and is optional." }
+  ],
+  "your_controls": [
+    "**Revoke Camera, Photos or Notifications access** in **iOS Settings → Winder**.",
+    "**Delete a roll** in the Darkroom: swipe left on the roll → **Delete roll**. Photos already saved to your Photos library are not removed; delete those in Photos.",
+    "**Delete everything** stored in Winder by deleting the app. Undeveloped rolls are lost when you do.",
+    "**Cancel a subscription** in **iOS Settings → your name → Subscriptions**."
+  ],
+  "subscription": {
+    "restore_location": "in Settings → Restore Purchases, and on the Winder Pro screen"
+  },
+  "support_faq": [
+    { "q": "Why can't I see the photo I just took?", "a": "That is how Winder works. Like a film camera, it shows no preview. You see your photos when the roll comes back from the darkroom." },
+    { "q": "How long does a roll take to develop?", "a": "About an hour. Your very first roll takes about a minute. If you allow notifications, Winder tells you when it is ready. Winder Pro can also develop now or on a date you pick." },
+    { "q": "Do I have to finish all 24 shots?", "a": "No. You can finish a roll early and send it to the darkroom. The frames you did not use are skipped." },
+    { "q": "Where are my photos saved?", "a": "Once a roll is developed, its photos are saved to your Photos library. If they are not there, open **iOS Settings → Winder → Photos** and choose **Add Photos Only**." },
+    { "q": "I deleted the app. Can I get my rolls back?", "a": "Developed photos are still in your Photos library. Rolls that were not developed lived only inside Winder, so they are deleted with the app. An iCloud backup of your iPhone made while the app was installed may still contain them." },
+    { "q": "How does double exposure work?", "a": "Use **Rewind** to wind the film back to an earlier frame, then shoot again over it. Both shots are blended into one photo. Free includes one rewind per roll; Pro is unlimited." },
+    { "q": "What happens if I open the lid?", "a": "Light hits the film, so the last one to three frames may burn with light leaks. It does not make the roll develop faster, and it cannot be undone." },
+    { "q": "Are my photos uploaded anywhere?", "a": "No. Photos are developed on your iPhone and Winder never uploads them." },
+    { "q": "What is free and what is in Winder Pro?", "a": "Free: unlimited 24-shot rolls, 2 films plus Today's Film, one rewind per roll, the date stamp, the contact sheet and saving to Photos, with no watermark. Pro: every film, 36-shot rolls, unlimited rewinds, develop now or on a date you pick, and shooting from the Lock Screen and Camera Control. Choose weekly, yearly or a one-time lifetime purchase." },
+    { "q": "Is there a free trial?", "a": "The yearly plan has a 7-day free trial for eligible first-time subscribers. The price and the date you will be charged are shown before you confirm. Cancel at least 24 hours before the trial ends to avoid being charged." },
+    { "q": "How do I restore my purchase on a new iPhone?", "a": "Open **Settings → Restore Purchases** while signed in with the same Apple Account you bought with." }
+  ]
+}
