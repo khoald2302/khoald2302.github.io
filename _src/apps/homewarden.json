@@ -2,20 +2,20 @@
   "slug": "homewarden",
   "name": "Homewarden: WiFi & Camera Scan",
   "device_name": "Homewarden",
-  "tagline": "See who's on your Wi-Fi, check a room for hidden cameras, and find Bluetooth trackers near you — all on your iPhone, with no account.",
+  "tagline": "See who's on your Wi-Fi, check a room for hidden cameras, and get a safety score for your home network — all on your iPhone, with no account.",
   "app_store_id": "",
   "contact_email": "khoald2302.ai@gmail.com",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   "ads": false,
   "tracking": false,
   "analytics": true,
-  "storage_summary": "Everything Homewarden finds stays on your iPhone: the devices on your network and the names you give them, your safety score, room measurements, room sweeps, Bluetooth trackers and the places they were seen, and your saved Wi-Fi passwords. Homewarden has no account and no server of its own. To check whether your internet works, it opens a connection to a public test address and looks up a public web address; nothing about you or your network is sent with them. The only data that leaves your iPhone for us is anonymous usage measurement, which never includes any of the above.",
+  "storage_summary": "Everything Homewarden finds stays on your iPhone: the devices on your network and the names you give them, your safety score, room measurements, room sweeps and your saved Wi-Fi passwords. Homewarden has no account and no server of its own. To check whether your internet works, it opens a connection to a public test address and looks up a public web address; nothing about you or your network is sent with them. The only data that leaves your iPhone for us is anonymous usage measurement, which never includes any of the above.",
   "processors": {
     "google_analytics": {
       "name": "Google Analytics for Firebase",
       "purpose": "Measures which features are used and which errors happen (for example whether onboarding was finished, a network scan or room sweep was run, or the Pro screen was opened) so we can fix problems and improve Homewarden. Not used for advertising or cross-app tracking, and it does not read your advertising identifier.",
-      "data": "usage events and fixed error codes (never your network name, IP addresses, device names, the devices on your network, Bluetooth trackers, locations, room names, notes or passwords), the Pro plan chosen and whether a purchase succeeded, an app-instance identifier, app version, device model, OS version, locale and approximate region derived from your IP address",
+      "data": "usage events and fixed error codes (never your network name, IP addresses, device names, the devices on your network, locations, room names, notes or passwords), the Pro plan chosen and whether a purchase succeeded, an app-instance identifier, app version, device model, OS version, locale and approximate region derived from your IP address",
       "policy_url": "https://firebase.google.com/support/privacy"
     },
     "apple_storekit": {
@@ -33,7 +33,7 @@
   },
   "data_sent": [
     {
-      "what": "Usage events and fixed error codes, app version, device model, OS version, an app-instance identifier and approximate region. Never your network, devices, trackers, locations or passwords",
+      "what": "Usage events and fixed error codes, app version, device model, OS version, an app-instance identifier and approximate region. Never your network, devices, locations or passwords",
       "to": "google_analytics",
       "why": "Understand which features are used and which errors happen, so we can fix and improve the app"
     },
@@ -52,15 +52,14 @@
     "Network scans: the devices found on your Wi-Fi (IP address, the name they announce, open ports) and the names, types and \"This is mine\" marks you give them.",
     "Your safety score, room signal measurements and room names, and Wake on LAN entries you add (name and MAC address you type).",
     "Room sweeps: the place name you type, the checklist you ticked, suspicious network devices and your notes. Camera views used to look for infrared lights or lenses are never recorded or saved.",
-    "Bluetooth trackers seen near you and your trusted devices. If you turn on **Watch for trackers following me**, the approximate places (rounded to about 100 m) where a tracker was seen; these are deleted automatically after 7 days.",
     "Your Wi-Fi vault: passwords are kept in the iPhone Keychain, protected by Face ID or your passcode; network names and notes are kept in the app.",
     "Delete history at any time with **Settings → Clear history**, delete vault entries one by one, or delete the app to remove everything."
   ],
   "not_collected": [
     "Your name, email address or any account, because Homewarden has no sign-in and no server of its own.",
     "Your network name, IP addresses, the devices on your network or their names.",
-    "Bluetooth trackers you find, or your location. Places where a tracker was seen never leave your iPhone.",
-    "Your Wi-Fi passwords. Homewarden cannot read passwords saved by iOS and never sends vault passwords to us.",
+    "Your location.",
+    "Your Wi-Fi passwords. Homewarden cannot read passwords saved by iOS, and the passwords in your vault stay in your Keychain; usage measurement only records fixed error codes, never a password.",
     "Camera images: the camera tools and the Wi-Fi QR scanner record and save nothing.",
     "Your advertising identifier (IDFA). Homewarden never shows the App Tracking Transparency prompt and shows no ads.",
     "Crash reports, because the app includes no crash-reporting SDK.",
@@ -76,14 +75,6 @@
       "why": "because iOS only shows an app the name and security type of your Wi-Fi network when location is allowed. Homewarden does not store or send your location for this."
     },
     {
-      "name": "Location (Always)",
-      "why": "only if you turn on **Watch for trackers following me**, to note roughly where a tracker was seen so it can warn you when the same tracker shows up in several places. These places stay on your iPhone and are deleted after 7 days."
-    },
-    {
-      "name": "Bluetooth",
-      "why": "to scan for Bluetooth trackers near you, help you find one, and make a supported tracker play a sound."
-    },
-    {
       "name": "Camera",
       "why": "to scan Wi-Fi QR codes and to help you spot infrared lights and camera lenses. Nothing is recorded or saved."
     },
@@ -93,14 +84,13 @@
     },
     {
       "name": "Notifications",
-      "why": "to tell you when a new device joins your Wi-Fi or a tracker seems to be following you. Notifications are created on your iPhone."
+      "why": "to tell you when a new device joins your Wi-Fi. Notifications are created on your iPhone."
     }
   ],
   "your_controls": [
-    "**Clear scan, sweep and tracker history** in **Settings → Clear history**, or delete the app.",
-    "**Turn off tracker watching** in **Trackers → Watch for trackers following me**; the places already noted are deleted within 7 days.",
+    "**Clear scan and sweep history** in **Settings → Clear history**, or delete the app.",
     "**Turn off iCloud Keychain sync** in **Settings**; your vault then stays on this iPhone only.",
-    "**Revoke any permission** (Local Network, Location, Bluetooth, Camera, Notifications) in iOS **Settings → Homewarden**."
+    "**Revoke any permission** (Local Network, Location, Camera, Notifications) in iOS **Settings → Homewarden**."
   ],
   "subscription": {
     "restore_location": "in **Settings → Restore Purchases**, or at the bottom of the Homewarden Pro screen"
@@ -123,8 +113,8 @@
       "a": "No method can. The network check finds cameras on the same Wi-Fi you are connected to; cameras on another network, on cellular, or recording to a memory card cannot be seen that way. Use the infrared and lens finders and the room checklist as well."
     },
     {
-      "q": "Does Homewarden detect AirTags?",
-      "a": "Your iPhone already warns you about an unknown AirTag moving with you. Homewarden looks for Tile, Samsung SmartTag, Chipolo, Pebblebee and Google Find Hub trackers."
+      "q": "Does Homewarden find Bluetooth trackers or AirTags?",
+      "a": "Not in this version. Your iPhone already warns you about an unknown AirTag moving with you."
     },
     {
       "q": "Can Homewarden show the Wi-Fi passwords saved on my iPhone?",
@@ -132,7 +122,7 @@
     },
     {
       "q": "Why does Homewarden ask for my location?",
-      "a": "iOS only shows an app your Wi-Fi network's name and security type when location is allowed. Always location is needed only if you turn on tracker watching. Your location never leaves your iPhone."
+      "a": "iOS only shows an app your Wi-Fi network's name and security type when location is allowed. Homewarden asks only while you use it, and your location never leaves your iPhone."
     }
   ]
 }
