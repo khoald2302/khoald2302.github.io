@@ -1,10 +1,11 @@
 {
   "slug": "homewarden",
-  "name": "Homewarden",
+  "name": "Homewarden: WiFi & Camera Scan",
+  "device_name": "Homewarden",
   "tagline": "See who's on your Wi-Fi, check a room for hidden cameras, and find Bluetooth trackers near you — all on your iPhone, with no account.",
   "app_store_id": "",
   "contact_email": "khoald2302.ai@gmail.com",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-24",
   "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   "ads": false,
   "tracking": false,
@@ -127,7 +128,7 @@
     },
     {
       "q": "Can Homewarden show the Wi-Fi passwords saved on my iPhone?",
-      "a": "No, iOS does not allow it. **Tools → See saved passwords** shows where to find them in iOS Settings or the Passwords app."
+      "a": "No, iOS does not allow it. **Tools → Saved password guide** shows where to find them in iOS Settings or the Passwords app."
     },
     {
       "q": "Why does Homewarden ask for my location?",
