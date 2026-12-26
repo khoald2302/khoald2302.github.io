@@ -1,0 +1,104 @@
+{
+  "slug": "handfall",
+  "name": "Handfall",
+  "tagline": "Turn a piano recording into falling notes you can practice.",
+  "app_store_id": "",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2026-12-26",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "storage_summary": "Your recordings, imported files, notes, videos and practice progress are stored only on your iPhone. Notes are written on the device, so your recordings are never uploaded. The only data that leaves your device is anonymous usage measurement and the purchases handled by Apple.",
+  "processors": {
+    "google_analytics": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures how the app is used (for example whether note writing finished, whether a practice section was completed, whether a video or sheet was exported, and whether a purchase went through) so we can fix problems and improve Handfall. Not used for advertising or cross-app tracking.",
+      "data": "a small set of usage events and their settings (never your audio, notes, song titles or file names), an app-instance identifier, app version, device model, OS version, locale, and approximate region derived from your IP address",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes your purchase of the app, skins and the Chopin pack, and verifies that you own them.",
+      "data": "your purchase receipt, handled by Apple. We never see your payment details, Apple Account or name",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    }
+  },
+  "data_sent": [
+    {
+      "what": "Usage events (never your audio, notes, song titles or file names), app-instance identifier, app and device info, approximate region",
+      "to": "google_analytics",
+      "why": "Understand how the app is used and improve it"
+    },
+    {
+      "what": "Your purchase receipt",
+      "to": "apple_storekit",
+      "why": "Confirm what you bought"
+    }
+  ],
+  "stored_on_device": [
+    "Your recordings, and the audio, video and MIDI files you import.",
+    "The notes Handfall writes and the edits you make.",
+    "Your practice progress, practice days and settings.",
+    "Videos and sheets you export, until you share or save them somewhere else."
+  ],
+  "not_collected": [
+    "Your name, email address or any account. The app has no sign-in.",
+    "Audio of any kind. The microphone is used on your iPhone only, and what it hears is never sent to us.",
+    "Your song titles, file names or notes.",
+    "Your advertising identifier (IDFA), precise location, contacts or browsing history."
+  ],
+  "permissions": [
+    {
+      "name": "Microphone",
+      "why": "to record a piece, and to check the notes you play while you practice. Audio stays on your iPhone."
+    },
+    {
+      "name": "Bluetooth",
+      "why": "only if you connect a Bluetooth MIDI keyboard, so Handfall can follow the notes you play."
+    },
+    {
+      "name": "Photos (add)",
+      "why": "to save the videos you make to your photo library. Handfall does not ask to see your photos."
+    }
+  ],
+  "your_controls": [
+    "**Delete a song** in the Songs tab. Your practice days stay.",
+    "**Turn off the microphone or Bluetooth** in **iOS Settings → Handfall**.",
+    "**Delete everything stored in Handfall** by deleting the app. Usage measurement stops with it. Videos you saved to Photos stay there."
+  ],
+  "support_faq": [
+    {
+      "q": "Do I need a piano?",
+      "a": "Yes, to practice. You need a piano or keyboard: the keys on screen show what to play and cannot be played. Without one you can still listen to pieces and watch the notes."
+    },
+    {
+      "q": "Which recordings work best?",
+      "a": "Solo piano, recorded close to the instrument, with little background noise. Songs with vocals or drums become a simpler piano version, and results vary."
+    },
+    {
+      "q": "Some notes are wrong. Can I fix them?",
+      "a": "Yes. Open the song and tap **Edit notes**. You can jump to the notes Handfall was unsure about."
+    },
+    {
+      "q": "I played the right note but the app keeps waiting.",
+      "a": "Tap **I played it** to carry on. Moving your iPhone closer to the piano can help, and you can choose **Relaxed** in the microphone check. A MIDI keyboard is the most reliable way to practice."
+    },
+    {
+      "q": "How do I connect a MIDI keyboard?",
+      "a": "Connect it to your iPhone with a cable, using an adapter if you need one."
+    },
+    {
+      "q": "How do I restore my skins or the Chopin pack?",
+      "a": "Tap **Restore Purchases** in Settings while signed in with the same Apple Account you bought with."
+    },
+    {
+      "q": "How do I get a refund?",
+      "a": "Refunds are handled by Apple. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com)."
+    },
+    {
+      "q": "Are my recordings uploaded?",
+      "a": "No. Notes are written on your iPhone, and your recordings never leave it unless you share them."
+    }
+  ]
+}
