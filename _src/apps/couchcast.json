@@ -1,0 +1,86 @@
+{
+  "slug": "couchcast",
+  "name": "Couchcast: Play Media on TV",
+  "device_name": "Couchcast",
+  "tagline": "Play the photos, videos and music from your iPhone, PC or NAS on the TV in your home.",
+  "app_store_id": "6848689685",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2026-12-26",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "storage_summary": "Your photos, videos and music go from your iPhone, PC or NAS to the TV you choose over your own network. They are never uploaded to us. The app also sends anonymous usage measurement, technical data used by the Google Cast component, an approximate photo location to Apple if you turn on place names, and the purchase handled by Apple if you buy Couchcast Pro.",
+  "processors": {
+    "google_analytics": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures how the app is used (for example whether a photo or video was played on a TV, which kind of TV connection was used, whether the Pro screen was opened and a purchase completed, and which errors people run into) so we can fix problems and improve Couchcast. Not used for advertising or cross-app tracking.",
+      "data": "a small set of usage events and their settings (never your photos, videos, music, file names, server addresses or passwords), an app-instance identifier, app version, device model, OS version, locale, approximate region derived from your IP address, and purchase events (product and result)",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "google_cast": {
+      "name": "Google Cast",
+      "purpose": "Finds Chromecast and Google TV devices on your network and controls playback on them.",
+      "data": "a device identifier and diagnostic data collected by Google's Cast component. It is not linked to your identity and not used for tracking",
+      "policy_url": "https://policies.google.com/privacy"
+    },
+    "apple_maps": {
+      "name": "Apple (place names)",
+      "purpose": "Turns the location saved in a photo into the name of a city or district, only if you turn on place names.",
+      "data": "the photo's coordinates rounded to about 1 km. The photo itself is not sent",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes your purchase or subscription payment and verifies that you own Couchcast Pro.",
+      "data": "your purchase receipt, handled by Apple. We never see your payment details, Apple Account or name",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    }
+  },
+  "data_sent": [
+    { "what": "Usage events (no media, no file names), app-instance identifier, app and device info, approximate region, purchase events", "to": "google_analytics", "why": "Understand how the app is used and improve it" },
+    { "what": "Device identifier and diagnostic data", "to": "google_cast", "why": "Find and control Chromecast and Google TV devices" },
+    { "what": "Photo coordinates rounded to about 1 km, only if you turn on place names", "to": "apple_maps", "why": "Show where a photo was taken" },
+    { "what": "Your purchase receipt", "to": "apple_storekit", "why": "Confirm that you own Couchcast Pro" }
+  ],
+  "stored_on_device": [
+    "Files you add to My Files, and temporary versions of photos and videos prepared for your TV.",
+    "Your settings, the TVs you used recently, and the servers you saved.",
+    "Passwords for saved servers and the guest Wi-Fi details you enter for a party. They are kept in the iPhone Keychain, on this iPhone only.",
+    "Photos your guests send during a party. They travel over your Wi-Fi straight to your iPhone and are deleted from the app when the party ends, unless you choose to save them to your Photos library. If you let guests download the party album, they can download the approved photos while the album is open.",
+    "City or district names already looked up for your photos, if you turned on place names."
+  ],
+  "not_collected": [
+    "Your name, email address or any account. The app has no sign-in.",
+    "Your photos, videos, music, or the names of your files and albums.",
+    "Your server addresses, user names and passwords, or your Wi-Fi details.",
+    "Your advertising identifier (IDFA), contacts, microphone or browsing history. Couchcast does not ask for your iPhone's location, shows no ads and does not track you across apps."
+  ],
+  "permissions": [
+    { "name": "Local Network", "why": "to find TVs, speakers and media servers in your home and to send your photos and videos to them." },
+    { "name": "Photos", "why": "to show your photos and videos so you can choose which ones to play on your TV. You can allow only selected photos." },
+    { "name": "Photos (add)", "why": "to save the photos your guests shared during a party, when you choose to keep them." }
+  ],
+  "your_controls": [
+    "**Revoke Photos or Local Network access** in **iOS Settings → Couchcast**.",
+    "**Turn off “Show where photos were taken”** in Photo Frame or in the photo game. Nothing is sent to look up places while it is off.",
+    "**Remove a saved server** in **Settings → Saved servers**. Files on the server are not touched.",
+    "**Delete the files stored in Couchcast** by deleting them in My Files or deleting the app. Photos already saved to your Photos library stay there.",
+    "**Cancel a subscription** in **iOS Settings → your name → Subscriptions**."
+  ],
+  "subscription": {
+    "restore_location": "in Settings → Restore purchases, and on the Couchcast Pro screen"
+  },
+  "support_faq": [
+    { "q": "My TV doesn't show up. What should I check?", "a": "Make sure the TV is fully on and on the same Wi-Fi network as your iPhone. Allow Local Network access in **iOS Settings → Couchcast**, and turn off any VPN. Guest and hotel Wi-Fi often stop devices from seeing each other." },
+    { "q": "Which TVs work with Couchcast?", "a": "Chromecast and Google TV, Smart TVs that support DLNA (many Samsung, LG and Sony models), and AirPlay devices for single photos, videos and music. Slideshows, Photo Frame and Party need Google Cast or a DLNA TV. Fire TV is not supported in this version." },
+    { "q": "The TV can't load my photo or video.", "a": "Some routers stop devices from talking to each other. This is called AP isolation or client isolation. Turn it off in your router settings, and keep the iPhone and the TV on the same Wi-Fi network." },
+    { "q": "A video has no sound or won't play.", "a": "Many TVs can't play DTS or AC3 audio, or formats such as MKV and some HEVC videos. Couchcast converts videos on your iPhone when needed. For a video on a server, try another TV or convert the file." },
+    { "q": "How do I play from a PC or NAS?", "a": "Turn on DLNA or media sharing on the PC or NAS, or use an SMB folder, and keep it on the same network as your iPhone. Then open the **Network** tab and choose it. SMB needs version 2 or 3." },
+    { "q": "Can I play Netflix or mirror my screen?", "a": "No. Couchcast plays your own photos, videos and music. Streaming apps protect their videos, so use the Cast button inside those apps instead." },
+    { "q": "Are my photos and videos uploaded anywhere?", "a": "No. They go to your TV over your own network and are never uploaded to us." },
+    { "q": "What happens to photos my guests send?", "a": "They go straight to the host's iPhone over Wi-Fi. They are deleted from the app when the party ends, unless the host saves them to Photos." },
+    { "q": "Is there a free trial?", "a": "The yearly plan has a 3-day free trial for eligible first-time subscribers. The weekly plan has no trial. The price and the date you will be charged are shown before you confirm. Cancel at least 24 hours before the trial ends to avoid being charged." },
+    { "q": "How do I restore my purchase on a new iPhone?", "a": "Open **Settings → Restore purchases** while signed in with the same Apple Account you bought with." }
+  ]
+}
