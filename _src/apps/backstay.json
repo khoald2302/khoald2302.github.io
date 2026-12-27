@@ -1,0 +1,149 @@
+{
+  "slug": "backstay",
+  "name": "Backstay: 2FA Authenticator",
+  "device_name": "Backstay",
+  "tagline": "Two-factor codes on your iPhone, with a backup you can test before you need it.",
+  "app_store_id": "",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2026-12-27",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "storage_summary": "Your 2FA keys, codes, recovery codes, notes, emails and phone numbers are stored encrypted on your device, and we never receive them. The app sends us anonymous usage measurement, which contains none of that and which you can turn off.",
+  "processors": {
+    "google_analytics": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures which features are used and which errors happen (for example that an account was added, a backup was made or the Backstay Pro screen was opened) so we can fix problems and improve Backstay. Not used for advertising or cross-app tracking, and it does not read your advertising identifier. You can turn it off in the app.",
+      "data": "usage events and fixed error codes (never your 2FA keys, codes, recovery codes, account or service names, websites, notes, emails, phone numbers, paper keys or files), the Pro plan chosen and whether a purchase succeeded, an app-instance identifier, app version, device model, OS version, language and approximate region derived from your IP address",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes the Backstay Pro weekly subscription and the one-time Lifetime purchase, including Family Sharing for Lifetime, and verifies that you own them.",
+      "data": "your purchase and subscription transactions, handled by Apple. We never see your payment details, Apple Account or name",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    },
+    "apple_icloud_backup": {
+      "name": "Apple (iCloud Backup)",
+      "purpose": "Backs up your whole device, if you turned iCloud Backup on in iOS Settings. Backstay itself does not use iCloud and does not sync.",
+      "data": "Backstay's stored data in encrypted form, as part of your device backup. We cannot access it",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    },
+    "support_email": {
+      "name": "Google (Gmail)",
+      "purpose": "Hosts our support mailbox. Used only if you write to us.",
+      "data": "your email address and whatever you write. The message the app prepares contains only the app version, device model and iOS version, and you see it before you send it",
+      "policy_url": "https://policies.google.com/privacy"
+    }
+  },
+  "data_sent": [
+    {
+      "what": "Usage events and fixed error codes, app version, device model, OS version, language, an app-instance identifier and approximate region. **Never** your keys, codes, account names or anything you typed",
+      "to": "google_analytics",
+      "why": "Understand which features are used and which errors happen. Off when you turn off **Share anonymous usage**"
+    },
+    {
+      "what": "Purchase and subscription transactions for Backstay Pro",
+      "to": "apple_storekit",
+      "why": "Process payments and unlock Pro; handled entirely by Apple"
+    },
+    {
+      "what": "Backstay's stored data, encrypted, inside your device backup",
+      "to": "apple_icloud_backup",
+      "why": "Only if you use iCloud Backup for your device"
+    },
+    {
+      "what": "Your email to support",
+      "to": "support_email",
+      "why": "Only if you contact us, to answer you"
+    }
+  ],
+  "stored_on_device": [
+    "Your accounts: 2FA keys, service and account names, websites and notes, encrypted on your device.",
+    "Recovery codes you save, and the emails and phone numbers you add to the recovery map, encrypted on your device.",
+    "The encryption keys, including your paper key, in the Keychain of your device. Backstay does not put them in iCloud Keychain.",
+    "If you turn on the Apple Watch app, the accounts you choose are sent directly to your own Watch and kept in its Keychain.",
+    "If you turn on AutoFill, the account names and websites it can suggest are given to iOS on your device.",
+    "**Files you save or share yourself** go where you choose. Backup files and handover kits are encrypted and open only with the key on paper. A text export from **Export codes** is not encrypted: anyone who opens it can use your codes, so delete it once the other app has read it.",
+    "Codes you copy leave the clipboard after 60 seconds and stay on this device, unless you turn on **Copy across my devices**."
+  ],
+  "not_collected": [
+    "Your 2FA keys, codes, recovery codes, account names, websites, notes, emails or phone numbers from the app.",
+    "Your name or any account, because Backstay has no sign-in and no server of its own.",
+    "Camera images or photos: they are read on your device to find a code or text, and are not saved or sent.",
+    "Face ID or Touch ID data, which stays with iOS. The app only learns whether you were recognised.",
+    "Your advertising identifier (IDFA), precise location or contacts.",
+    "Crash reports, because the app includes no crash-reporting SDK.",
+    "Payment details, which are handled by Apple."
+  ],
+  "permissions": [
+    {
+      "name": "Camera",
+      "why": "to scan 2FA setup codes, printed Backstay keys, and the check code on your new phone. Images are read on your device and never saved or sent. Without it you can choose a photo or type a key by hand."
+    },
+    {
+      "name": "Face ID",
+      "why": "so only you can see your codes. Your device passcode works too, and you can turn off App lock in Settings."
+    },
+    {
+      "name": "Notifications",
+      "why": "for rehearsal reminders, a Backstay Pro feature. They are scheduled on your device and name no account."
+    }
+  ],
+  "your_controls": [
+    "**Turn off usage measurement** in **Settings → Share anonymous usage**.",
+    "**Delete everything on this device** in **Settings → Delete data**. This also removes the codes from AutoFill and your Apple Watch. Files and paper you saved are not touched, and the services you use will still ask for a code, so save a backup first.",
+    "**Take your codes with you** in **Settings → Backup** or **Settings → Export codes**. Both are free.",
+    "**Revoke camera, Face ID or notification access** in iOS Settings."
+  ],
+  "subscription": {
+    "restore_location": "in **Settings → Restore purchases**, or **Restore** on the Backstay Pro screen"
+  },
+  "support_faq": [
+    {
+      "q": "How do I move my codes from Google Authenticator or another app?",
+      "a": "In Google Authenticator, open **Transfer accounts** and export. In Backstay, tap **Import** on the first screen, choose **Google Authenticator** and scan every QR code it shows. If you already have accounts in Backstay, add an account and point the camera at the export code instead. Backstay also reads a text file of otpauth links. Keep your old app until you have signed in once with a new code."
+    },
+    {
+      "q": "How do I back up my codes?",
+      "a": "Open **Settings → Backup** and make a backup. You get an encrypted file and a paper key. Keep them in two different places: you need **both** to restore. Then try **New phone rehearsal** in the **Recovery** tab, which checks that the file and the paper really bring your codes back, without changing anything."
+    },
+    {
+      "q": "I got a new iPhone. How do I move?",
+      "a": "On your old phone, make a backup and have its paper key ready. On the new one, open **Moving to a new phone** on the first screen, or in the **Recovery** tab, and restore that file. The two phones can then check each other with a QR code before you let go of the old one. Afterwards turn AutoFill back on and choose your Apple Watch accounts again."
+    },
+    {
+      "q": "I lost my paper key. Can you recover my codes?",
+      "a": "No. We never have your codes or your key, so nobody can open a backup without it, including us. If Backstay still works on your phone, open **Settings → Backup** to show and print the key again. If the phone is gone too, use the recovery codes each service gave you, or that service's own account recovery."
+    },
+    {
+      "q": "A service says my code is wrong.",
+      "a": "Codes depend on the time. In iOS **Settings → General → Date & Time**, turn on **Set Automatically**. Then check that the code belongs to the right account. If you have just added it, setup may not be finished: enter the code on the service's website to complete it."
+    },
+    {
+      "q": "What is free, and what is in Backstay Pro?",
+      "a": "Free: 3 accounts, backups, restoring, exporting, the recovery check and opening a handover kit. Backstay Pro adds unlimited accounts, AutoFill, widgets and Control Center, Apple Watch, making handover kits, and unlimited rehearsals with reminders. Pro is a weekly subscription or a one-time Lifetime purchase; Lifetime can be shared through Family Sharing."
+    },
+    {
+      "q": "What happens to my codes if my weekly plan ends?",
+      "a": "You keep every code you added, even above 3, and can still view, copy, back up and export them. You cannot add more, and AutoFill, widgets, Apple Watch and new handover kits turn off."
+    },
+    {
+      "q": "I bought Lifetime but still have the weekly plan.",
+      "a": "Buying Lifetime does not cancel the weekly plan. Open **Settings → Manage subscription** in Backstay and cancel it so you are not charged again."
+    },
+    {
+      "q": "How do I turn on AutoFill?",
+      "a": "AutoFill is part of Backstay Pro. In iOS open **Settings → General → AutoFill & Passwords**, turn on **AutoFill Passwords and Passkeys**, then turn on **Backstay** under **AutoFill From**. An account is suggested only when it has a website: open the account in Backstay and tap **Edit** to add one."
+    },
+    {
+      "q": "What is a handover kit?",
+      "a": "An encrypted file and a key on paper that let someone you trust open the codes you choose. Neither half opens anything alone, but anyone with both can open the kit **right away**: there is no waiting period. They need an iPhone or iPad with Backstay, which is free for this. Backstay does not store passwords."
+    },
+    {
+      "q": "How do I delete my data?",
+      "a": "Open **Settings → Delete data** and type DELETE. This removes your codes, keys and kits from this device and cannot be undone. Two-factor sign-in stays on at your services, so save a backup or turn it off there first. Deleting the app also deletes the codes on that device."
+    }
+  ]
+}
