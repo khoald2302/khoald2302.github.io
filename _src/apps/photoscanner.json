@@ -1,0 +1,92 @@
+{
+  "slug": "photoscanner",
+  "name": "Leafback",
+  "device_name": "Leafback",
+  "tagline": "Scan pages of a paper photo album and keep each photo separately. Photos are processed on your iPhone. No account.",
+  "app_store_id": "6854959433",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2027-01-01",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "storage_summary": "Your page pictures, photos, albums, notes and settings are stored on your iPhone. The app itself sends out only usage measurement, which never includes your pictures or anything you type.",
+  "processors": {
+    "google_analytics": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures which features are used and which errors happen (for example whether a page was saved, an album was exported or the Pro screen was opened) so we can fix problems and improve Leafback. Not used for advertising or cross-app tracking, and it does not read your advertising identifier.",
+      "data": "usage events and error codes (never your pictures, file names, album names or anything you type), the Pro product and whether a purchase succeeded, an app-instance identifier, app version, device model, OS version, locale and approximate region derived from your IP address",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes the one-time Leafback Pro purchase and verifies that you own it.",
+      "data": "your purchase transaction, handled by Apple. We never see your payment details, Apple Account or name",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    }
+  },
+  "data_sent": [
+    {
+      "what": "Usage events and error codes, app version, device model, OS version, locale, an app-instance identifier and approximate region. Never your pictures, file names, album names or anything you type",
+      "to": "google_analytics",
+      "why": "Understand which features are used and which errors happen, so we can fix and improve the app"
+    },
+    {
+      "what": "The purchase transaction for Leafback Pro",
+      "to": "apple_storekit",
+      "why": "Process the payment and unlock Pro; handled entirely by Apple"
+    }
+  ],
+  "stored_on_device": [
+    "The album pages you photograph or import, the separate photos made from them, and any retakes.",
+    "Your albums, notes, dates, edits and settings.",
+    "Finding photos on a page, straightening, quality hints, edits and compression all run on your iPhone.",
+    "Items you delete stay in **Recently deleted** for 30 days so you can recover them, and are then removed. You can delete them sooner there.",
+    "When you export, the files go where you choose, such as Photos or a folder in Files. If that folder is synced by iCloud Drive or another service, that service handles the copies under its own policy.",
+    "If you back up your iPhone to iCloud, the app's saved data may be part of your own backup, like any other app's. We cannot see it."
+  ],
+  "not_collected": [
+    "Your name, email address or any account, because Leafback has no sign-in and no server of its own.",
+    "Your pictures, notes, album names or file names.",
+    "Your advertising identifier (IDFA), precise location or contacts. Leafback shows no ads.",
+    "Crash reports, because the app includes no crash-reporting SDK.",
+    "Payment details, which are handled by Apple."
+  ],
+  "permissions": [
+    {
+      "name": "Camera",
+      "why": "to photograph album pages and retake single photos. The pictures stay on your iPhone."
+    },
+    {
+      "name": "Photos (add only)",
+      "why": "to save your separated photos to Photos. Leafback cannot browse your library; photos you import are chosen by you in the system photo picker."
+    }
+  ],
+  "your_controls": [
+    "**Revoke Camera or Photos access** in iOS Settings. You can still import pages with the photo picker or from Files.",
+    "**Delete pages and photos** in the app, then remove them for good in **Recently deleted**.",
+    "**Delete everything** by deleting the app. Export your albums first: we have no copy and cannot restore them."
+  ],
+  "support_faq": [
+    {
+      "q": "Are my photos uploaded anywhere?",
+      "a": "No. Pages are split, checked and edited on your iPhone. Photos leave the app only when you export them to a place you choose."
+    },
+    {
+      "q": "A photo was missed or its frame is wrong. What can I do?",
+      "a": "On the page screen you can add a frame, drag its corners, split one frame into two or merge frames. Photos that are very dark or touch each other are harder to separate automatically."
+    },
+    {
+      "q": "I deleted a page by mistake. Can I get it back?",
+      "a": "Yes, for 30 days. Open **Settings → Recently deleted** and restore it."
+    },
+    {
+      "q": "I bought Pro but it is not active on this iPhone.",
+      "a": "Use **Settings → Restore purchase** with the same Apple Account you bought it with. Pro is a one-time purchase, so you are not charged again."
+    },
+    {
+      "q": "What happens to my photos if I delete the app?",
+      "a": "Everything stored in the app is removed and we cannot recover it. Use **Settings → Export everything** first. Exporting is always free."
+    }
+  ]
+}
