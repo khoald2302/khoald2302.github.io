@@ -221,8 +221,10 @@ def privacy(app):
         names = [procs[p]["name"] for p in procs if procs[p].get("requires_consent")]
         who = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
         summary.append(f"**AI features.** Content you choose to submit is sent to {who} for processing — only after you agree on the in-app “{consent['screen_name']}” screen.")
+    # health.no_ai (tuỳ chọn): app không có AI thì đừng nhắc "AI providers".
+    no_ai = bool(health and health.get("no_ai"))
     if health:
-        summary.append("**Apple Health.** Health data stays on your device and is never sent to our AI providers, our servers, or any third party." if health.get("never_shared") else "**Apple Health.** See section 4.")
+        summary.append(f"**Apple Health.** Health data stays on your device and is never sent to {'us' if no_ai else 'our AI providers, our servers,'} or any third party." if health.get("never_shared") else "**Apple Health.** See section 4.")
     summary.append("**No account, no server of our own.** " + app.get("storage_summary", "Your app data is stored on your device."))
     summary.append("**We never sell your data.**")
     sections.append(f'<h2>Summary</h2>\n<div class="box">{ul(summary)}</div>')
@@ -263,7 +265,7 @@ def privacy(app):
         body = [f"**Read:** {', '.join(health['read'])} — {health['read_why']}"]
         if health.get("write"):
             body.append(f"**Write:** {', '.join(health['write'])} — {health['write_why']}")
-        never = ("<p>Health data is kept on your device by Apple Health. We <strong>never</strong> send it to our AI providers, analytics providers, our servers, advertisers or anyone else, and we never use it for advertising or data mining.</p>"
+        never = (f"<p>Health data is kept on your device by Apple Health. We <strong>never</strong> send it to {'us' if no_ai else 'our AI providers'}, analytics providers, {'' if no_ai else 'our servers, '}advertisers or anyone else, and we never use it for advertising or data mining.</p>"
                  if health.get("never_shared") else "")
         sections.append(f"""<h2>{n}. Apple Health (HealthKit)</h2>
 <p>If you connect Apple Health, the app uses it only to power in-app features:</p>
@@ -301,7 +303,9 @@ def privacy(app):
         keep += " Advertising partners retain ad data only as described in their own policies."
     # analytics (tuỳ chọn, mặc định true): app không có SDK analytics/crash thì không nhắc tới.
     if app.get("analytics", True):
-        keep += " Analytics and crash data are kept for the provider's standard retention period."
+        # crash_reports (tuỳ chọn, mặc định true): false khi app có analytics nhưng không gửi báo cáo crash.
+        keep += (" Analytics and crash data are kept for the provider's standard retention period." if app.get("crash_reports", True)
+                 else " Analytics data is kept for the provider's standard retention period.")
     sections.append(f"""<h2>{n}. How long we keep it</h2>
 <p>{keep}</p>""")
     n += 1
@@ -315,7 +319,7 @@ def privacy(app):
     # spec "purchases": false (free app, no IAP) drops the contract basis for purchases
     purchases = "For purchases, we rely on performing our contract with you." if app.get("purchases", True) else ""
     if app.get("analytics", True):
-        basis = " ".join(bases) + " For analytics and crash diagnostics we rely on our legitimate interest in keeping the app working and improving it. " + purchases
+        basis = " ".join(bases) + f" For analytics{' and crash diagnostics' if app.get('crash_reports', True) else ''} we rely on our legitimate interest in keeping the app working and improving it. " + purchases
     else:
         basis = " ".join(bases + ([purchases] if purchases else []))
     sections.append(f"""<h2>{n}. Legal bases</h2>

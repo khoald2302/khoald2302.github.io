@@ -1,0 +1,144 @@
+{
+  "slug": "tickwalk",
+  "name": "Tickwalk: Cozy Step Counter",
+  "device_name": "Tickwalk",
+  "tagline": "Your steps wind a little wooden tower with a music box inside, and write a story page by page.",
+  "app_store_id": "",
+  "contact_email": "khoald2302.ai@gmail.com",
+  "last_updated": "2027-01-01",
+  "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+  "ads": false,
+  "tracking": false,
+  "analytics": true,
+  "crash_reports": false,
+  "storage_summary": "Your steps, water, breathing, sleep, tower and story are kept on your iPhone and are never sent to us or to anyone we work with. What the app does send is anonymous usage measurement, which you can turn off, and your purchase if you buy The Whole Book, which Apple handles.",
+  "processors": {
+    "firebase": {
+      "name": "Google Analytics for Firebase",
+      "purpose": "Measures how the app is used (for example whether the introduction was finished, a machine was looked at, a picture was shared, or the page of The Whole Book was opened) and which errors people run into, so we can fix problems and improve Tickwalk. Not used for advertising or cross-app tracking, and it does not read your advertising identifier.",
+      "data": "a small set of usage events with fixed values and fixed error codes, purchase events (product, price and result), an app-instance identifier, app version, device model, OS version, language and approximate region derived from your IP address. Never your steps, water, breathing or sleep, and never your songs, tower parts, glazes or story pages, because those would show how much you walk",
+      "policy_url": "https://firebase.google.com/support/privacy"
+    },
+    "apple_storekit": {
+      "name": "Apple (App Store purchases)",
+      "purpose": "Processes the one-time purchase of The Whole Book and confirms that you own it.",
+      "data": "your purchase transaction, handled by Apple. We never see your payment details, Apple Account or name",
+      "policy_url": "https://www.apple.com/legal/privacy/"
+    }
+  },
+  "data_sent": [
+    {
+      "what": "Usage events and error codes with fixed values, purchase events, an app-instance identifier, app and device info, and approximate region. Never your steps, water, breathing or sleep",
+      "to": "firebase",
+      "why": "Understand how the app is used and improve it, only while **Settings → Share usage data** is on. It is on until you turn it off"
+    },
+    {
+      "what": "Your purchase transaction for The Whole Book",
+      "to": "apple_storekit",
+      "why": "Take the payment and open chapters two to five"
+    }
+  ],
+  "stored_on_device": [
+    "The water, breathing and sleep you log, for every day you logged them, not only the seven days the app shows.",
+    "Your step counts for today and the last few days. The steps of earlier days are read again from Apple Health or the motion sensor when the app shows them.",
+    "Your tower, glazes, songs, visitors and the story pages you have read, and your settings: water goal, glass size, sound, step source and reminder time.",
+    "**iCloud Backup.** If it is on for your iPhone, Apple includes your tower, glazes, songs and story in that backup, but not your steps, water, breathing or sleep. The backup belongs to your Apple Account and we have no access to it.",
+    "**The file that moves your tower to another iPhone.** It is made only when you tap **Export file**, and it holds your tower, glazes, songs and water goal, today's steps, and all the water, breathing and sleep you logged. It goes only where you choose to send it. Tickwalk never puts it in iCloud by itself.",
+    "**Pictures and clips you share** show your tower. They hold no step counts or health numbers, and go only where you choose to send them."
+  ],
+  "not_collected": [
+    "Your name, email address or any account. Tickwalk has no sign-in and no server.",
+    "Your steps, water, breathing or sleep, or how far your tower, songs or story have come.",
+    "Your precise location, contacts, microphone or browsing history.",
+    "Your photo library. Tickwalk only asks to **add** a picture or clip and cannot see your other photos.",
+    "Crash reports, because the app includes no crash-reporting SDK.",
+    "Payment details, which are handled by Apple."
+  ],
+  "permissions": [
+    {
+      "name": "Apple Health (steps, read only)",
+      "why": "to wind the music box, build your tower and show your last seven days. Tickwalk writes nothing to Apple Health."
+    },
+    {
+      "name": "Motion & Fitness",
+      "why": "only if you choose to count steps with this iPhone's sensor instead of Apple Health. The counts stay on your iPhone."
+    },
+    {
+      "name": "Notifications",
+      "why": "only if you turn on the **Gentle reminder**, which is off at first. It is scheduled on your iPhone, at most once a day."
+    },
+    {
+      "name": "Photos (add only)",
+      "why": "only when you save a picture or clip of your tower."
+    }
+  ],
+  "health": {
+    "read": [
+      "steps"
+    ],
+    "read_why": "used on your iPhone to wind the music box, build your tower, open the story and show your last seven days, in the app and on its widget.",
+    "never_shared": true,
+    "no_ai": true
+  },
+  "your_controls": [
+    "**Stop usage measurement** by turning off **Settings → Share usage data**. Sending stops at once and the anonymous identifier is reset.",
+    "**Stop reading your steps** by turning off Steps for Tickwalk in the Health app, or Motion & Fitness in iOS Settings. Water, breathing and sleep still work.",
+    "**Remove a glass of water** you logged by mistake, on the **Today** page.",
+    "**Take your data with you** with **Settings → Move to another iPhone → Export file**.",
+    "**Delete everything** stored in Tickwalk by deleting the app. This deletes the tower too. Files you exported and your iPhone backups are yours to delete."
+  ],
+  "support_faq": [
+    {
+      "q": "My steps don't show up.",
+      "a": "Open **Settings → Step source** in Tickwalk. For Apple Health: open the Health app, tap your picture, choose **Apps** under Privacy, then **Tickwalk**, and turn on **Steps**. You can also choose **This iPhone's sensor** instead. Carry your iPhone while you walk. Steps from Apple Watch can arrive late."
+    },
+    {
+      "q": "Why did the tower stop growing today?",
+      "a": "The first 7,000 steps of each day count toward the tower. Every 2,000 steps add one part and one story page, and leftover steps carry over to the next day. The key keeps turning however far you walk."
+    },
+    {
+      "q": "What happens if I miss a day, or don't open the app?",
+      "a": "You lose nothing. Songs you have not heard wait for you. Steps from the last seven days still count when you open Tickwalk again."
+    },
+    {
+      "q": "I can't hear the music.",
+      "a": "Turn off silent mode on your iPhone, turn up the volume, and check that **Sound** is on in Tickwalk's Settings. The music box also stays quiet while another app is playing audio."
+    },
+    {
+      "q": "What is free, and what is The Whole Book?",
+      "a": "Chapter one, the Astronomy Tower and all four habits are free. The Whole Book adds chapters two to five with four more towers. It is one payment, kept for good, and not a subscription. Chapter two opens right away; the later chapters open as you walk."
+    },
+    {
+      "q": "I bought The Whole Book but the chapters are closed.",
+      "a": "Tap **Settings → Restore purchases**, signed in with the same Apple Account you used to buy. This also works on a new iPhone. If a purchase is waiting for approval from a parent, the chapters open by themselves once it is approved."
+    },
+    {
+      "q": "How do I get a refund?",
+      "a": "Refunds are handled by Apple. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com). After a refund, chapters two to five close again, and your progress in them is kept."
+    },
+    {
+      "q": "How do I move my tower to a new iPhone?",
+      "a": "On the old iPhone, open **Settings → Move to another iPhone → Export file** and send the file, most simply with AirDrop. Open it on the new iPhone and confirm. It replaces the tower on that iPhone. The Whole Book does not travel in the file: use **Restore purchases** there."
+    },
+    {
+      "q": "Can I delete Tickwalk and install it again?",
+      "a": "**Deleting Tickwalk from this iPhone deletes the tower.** Export the file first if you want to reinstall. If something is not working, please email us before you delete the app."
+    },
+    {
+      "q": "Is my tower in my iCloud backup?",
+      "a": "Your tower, glazes, songs and story are, if iCloud Backup is on. Your water, breathing and sleep are not, because Tickwalk keeps health numbers out of iCloud. To move those too, use **Export file**."
+    },
+    {
+      "q": "I logged a glass of water by mistake.",
+      "a": "Open **Today** and remove the glass. You can change the usual glass size and your goal there too. To log a different size just once, touch and hold the **Water** button under the tower."
+    },
+    {
+      "q": "Does Tickwalk measure my sleep?",
+      "a": "No. It notes the time between two taps, when you put the tower to sleep and when you wake it."
+    },
+    {
+      "q": "Is Tickwalk a medical app?",
+      "a": "No. Tickwalk is not a medical device. Ask your doctor before changing a habit for your health, and if your doctor told you to limit fluids, follow your doctor. If you feel dizzy or short of breath while breathing along, stop and breathe normally. The studies behind the numbers are in **Settings → Where the numbers come from**."
+    }
+  ]
+}
