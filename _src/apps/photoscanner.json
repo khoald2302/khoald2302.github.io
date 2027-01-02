@@ -5,7 +5,7 @@
   "tagline": "Scan pages of a paper photo album and keep each photo separately. Photos are processed on your iPhone. No account.",
   "app_store_id": "6854959433",
   "contact_email": "khoald2302.ai@gmail.com",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "terms_url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
   "ads": false,
   "tracking": false,
@@ -15,13 +15,13 @@
     "google_analytics": {
       "name": "Google Analytics for Firebase",
       "purpose": "Measures which features are used and which errors happen (for example whether a page was saved, an album was exported or the Pro screen was opened) so we can fix problems and improve Leafback. Not used for advertising or cross-app tracking, and it does not read your advertising identifier.",
-      "data": "usage events and error codes (never your pictures, file names, album names or anything you type), the Pro product and whether a purchase succeeded, an app-instance identifier, app version, device model, OS version, locale and approximate region derived from your IP address",
+      "data": "usage events and error codes (never your pictures, file names, album names or anything you type), the Pro plan, whether a purchase succeeded and whether it started with a free trial, an app-instance identifier, app version, device model, OS version, locale and approximate region derived from your IP address",
       "policy_url": "https://firebase.google.com/support/privacy"
     },
     "apple_storekit": {
       "name": "Apple (App Store purchases)",
-      "purpose": "Processes the one-time Leafback Pro purchase and verifies that you own it.",
-      "data": "your purchase transaction, handled by Apple. We never see your payment details, Apple Account or name",
+      "purpose": "Processes Leafback Pro purchases (the weekly subscription, its free trial and renewals, or the one-time lifetime purchase) and verifies that you own Pro.",
+      "data": "your purchase and subscription status, handled by Apple. We never see your payment details, Apple Account or name",
       "policy_url": "https://www.apple.com/legal/privacy/"
     }
   },
@@ -32,9 +32,9 @@
       "why": "Understand which features are used and which errors happen, so we can fix and improve the app"
     },
     {
-      "what": "The purchase transaction for Leafback Pro",
+      "what": "The purchase transaction and subscription status for Leafback Pro",
       "to": "apple_storekit",
-      "why": "Process the payment and unlock Pro; handled entirely by Apple"
+      "why": "Process the payment, renew the weekly plan and unlock Pro; handled entirely by Apple"
     }
   ],
   "stored_on_device": [
@@ -81,12 +81,23 @@
       "a": "Yes, for 30 days. Open **Settings → Recently deleted** and restore it."
     },
     {
-      "q": "I bought Pro but it is not active on this iPhone.",
-      "a": "Use **Settings → Restore purchase** with the same Apple Account you bought it with. Pro is a one-time purchase, so you are not charged again."
+      "q": "What is the difference between the weekly plan and lifetime?",
+      "a": "Both unlock the same Pro features. The weekly plan renews every week until you cancel it, and may start with a free trial if your Apple Account is eligible; the Pro screen shows the price and the trial length before you buy. Lifetime is a one-time purchase that never renews."
+    },
+    {
+      "q": "I have the weekly plan and bought lifetime. Am I still charged every week?",
+      "a": "Yes, until you cancel the weekly plan. Apple does not cancel it for you. Open **Settings → Manage Subscription** in Leafback and cancel it there."
+    },
+    {
+      "q": "What happens to my albums when the weekly plan ends?",
+      "a": "Nothing is deleted. You go back to the free version and can still view, edit and export your pages and photos."
     },
     {
       "q": "What happens to my photos if I delete the app?",
       "a": "Everything stored in the app is removed and we cannot recover it. Use **Settings → Export everything** first. Exporting is always free."
     }
-  ]
+  ],
+  "subscription": {
+    "restore_location": "at the bottom of the Pro screen, or in Settings → Restore Purchases"
+  }
 }
